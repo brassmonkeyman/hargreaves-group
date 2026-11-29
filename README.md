@@ -9,7 +9,7 @@ Built with [Eleventy](https://www.11ty.dev/) from the Coastline Safety Services 
 
 ## How changes are made
 
-Nothing goes straight to `main`: branch, pull request, review (with a Netlify preview once this repo is connected in Netlify), then merge. Merging runs **Build and deploy**, which publishes to GitHub Pages and, once connected, to the live server.
+Nothing goes straight to `main`: branch, pull request, review (with a Netlify deploy preview linked on the pull request; previews need a Netlify sign-in), then merge. Merging runs **Build and deploy**, which publishes to GitHub Pages and, once connected, to the live server.
 
 ## Where things are
 
