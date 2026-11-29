@@ -352,3 +352,12 @@ section.dark h2 { color: #fff; }
 section.dark .lead { color: #c9d6e2; }
 section.dark ul.checks li::before { color: var(--on-dark-accent); }
 section.dark .card { box-shadow: none; color: var(--text); }
+
+/* Contact section on the dark ground: light links and labels, white form fields,
+   fire-orange button as in the hero */
+section.dark a { color: var(--on-dark-accent); }
+section.dark .card a { color: var(--brand-dark); }
+section.dark form .req { color: #ff9a8f; }
+section.dark form .optional, section.dark .form-note { color: #c9d6e2; }
+section.dark .btn { background: var(--brand-light); color: var(--charcoal); }
+section.dark form input:focus, section.dark form textarea:focus, section.dark form select:focus { outline: 2px solid var(--on-dark-accent); outline-offset: 2px; }
