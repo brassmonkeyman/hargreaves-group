@@ -1,0 +1,121 @@
+---
+title: "Hargreaves Utility Group | Delivering Safety, Compliance & Assurance"
+description: "Hargreaves Utility Group: the parent company of SES Utilities, Derbyshire Fire & Safety and Coastline Safety Services, delivering safety, compliance and assurance across the UK."
+nav: home
+scripts:
+  - form.js
+---
+  <div class="hero">
+    <div class="container hero-split">
+      <div>
+        <h1>Delivering Safety, Compliance &amp; Assurance</h1>
+        <p>Hargreaves Utility Group brings together three specialist companies providing testing, inspection and survey services across the UK.</p>
+        <a class="btn" href="#companies">Our Companies</a>
+        <a class="btn secondary" href="#contact">Contact Us</a>
+      </div>
+      <img class="hero-logo" src="images/hug-logo-full.webp" alt="Hargreaves Utility Group logo: fire, lightning and water emblem with the SES Utilities, Derbyshire Fire &amp; Safety and Coastline Safety Services badges" width="440" height="440">
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2>About the Group</h2>
+      <p class="lead">Hargreaves Utility Group is the parent company of SES Utilities, Derbyshire Fire &amp; Safety and Coastline Safety Services.</p>
+      <p>Each company has its own team and specialisms. Together they cover:</p>
+      <ul class="checks">
+        <li>Fire hydrant testing, signage and remedial works</li>
+        <li>Underground leak detection and gas leakage surveys</li>
+        <li>Lightning conductor and earth electrode testing</li>
+        <li>Thermal imaging surveys</li>
+        <li>Electrical equipment testing</li>
+        <li>CAD drawing and utility mapping</li>
+      </ul>
+      <p>Contact the company you need directly, or get in touch with the group and we will put you in touch with the right team.</p>
+    </div>
+  </section>
+
+  <section class="alt" id="companies">
+    <div class="container">
+      <h2>Our Companies</h2>
+      <div class="grid">
+        <div class="card company-card">
+          <img src="images/badge-ses.webp" alt="SES Utilities" width="148" height="60">
+          <p class="where">Birmingham</p>
+          <ul class="services">
+            <li>Fire hydrant testing and remedial works</li>
+            <li>Underground leak detection</li>
+            <li>Lightning conductor testing</li>
+            <li>Thermal imaging surveys</li>
+            <li>Drawing office and utility mapping</li>
+          </ul>
+          <a class="more" href="https://sesutilities.co.uk/">Visit sesutilities.co.uk &rarr;</a>
+        </div>
+        <div class="card company-card">
+          <img src="images/badge-derbyshire.webp" alt="Derbyshire Fire &amp; Safety" width="175" height="60">
+          <p class="where">Derby</p>
+          <ul class="services">
+            <li>Fire hydrant testing</li>
+            <li>Lightning conductor testing</li>
+            <li>Thermal imaging surveys</li>
+            <li>Electrical equipment testing</li>
+          </ul>
+          <a class="more" href="https://derbyshirefireandsafety.org.uk/">Visit derbyshirefireandsafety.org.uk &rarr;</a>
+        </div>
+        <div class="card company-card">
+          <img src="images/badge-coastline.webp" alt="Coastline Safety Services" width="151" height="60">
+          <p class="where">Southampton</p>
+          <ul class="services">
+            <li>Thermal imaging surveys</li>
+            <li>Lightning conductor testing</li>
+          </ul>
+          <a class="more" href="https://coastlinesafetyservices.co.uk/">Visit coastlinesafetyservices.co.uk &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-box">
+        <div>
+          <p><strong>Phone:</strong> <a href="tel:02080584654">020 8058 4654</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@hargreavesutilitygroup.co.uk">info@hargreavesutilitygroup.co.uk</a></p>
+          <p><strong>Address:</strong><br>Hargreaves Utility Group<br>Great Portland Street<br>London<br>W1W 5PF</p>
+        </div>
+        <div>
+          <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+          <form id="enquiry-form" action="contact.php" method="post">
+            <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+
+            <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+            <label for="phone">Phone <span class="optional">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+
+            <label for="service">About</label>
+            <select id="service" name="service">
+              <option value="general">General group enquiry</option>
+              <option value="ses">SES Utilities</option>
+              <option value="derbyshire">Derbyshire Fire &amp; Safety</option>
+              <option value="coastline">Coastline Safety Services</option>
+            </select>
+
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" maxlength="5000" minlength="5" required placeholder="How can we help?"></textarea>
+
+            <!-- Spam trap: hidden from visitors, bots tend to fill it in. -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <p class="form-note">Fields marked * are required. We only use your details to reply to your enquiry; see our <a href="privacy-policy.html">privacy policy</a>.</p>
+            <button class="btn" type="submit">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>

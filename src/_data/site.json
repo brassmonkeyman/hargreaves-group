@@ -1,0 +1,24 @@
+{
+  "name": "Hargreaves Utility Group",
+  "strapline": "Delivering safety, compliance and assurance.",
+  "phone": "020 8058 4654",
+  "phoneLink": "tel:02080584654",
+  "email": "info@hargreavesutilitygroup.co.uk",
+  "address": ["Great Portland Street", "London, W1W 5PF"],
+  "year": 2026,
+  "logo": "images/hug-header-logo.webp",
+  "logoWidth": 356,
+  "logoHeight": 64,
+
+  "nav": [
+    { "key": "about", "title": "About", "url": "index.html#about" },
+    { "key": "companies", "title": "Our Companies", "url": "index.html#companies" },
+    { "key": "contact", "title": "Contact", "url": "index.html#contact" }
+  ],
+
+  "footerLinks": [
+    { "title": "Privacy Policy", "url": "privacy-policy.html" }
+  ],
+
+  "accreditations": []
+}
