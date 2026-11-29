@@ -20,7 +20,7 @@ Nothing goes straight to `main`: branch, pull request, review (with a Netlify de
 | `src/_includes/layouts/base.njk` | Shared layout: head, header and menu, footer. The accreditations row and group line only show when set in `site.json` |
 | `src/_data/site.json` | Name, phone, email, address, logo, menu items |
 | `src/styles.css` | All styling. Group colours at the top; the dark header and company-card styles at the end |
-| `src/images/` | Header logo (built from the group logo's emblem and wordmark), the full group logo, and the three company badges |
+| `src/images/` | Header logo (built from the group logo's emblem and wordmark), the full group logo, the SES Utilities and Coastline logos (copied from their sites) and the Derbyshire Fire & Safety badge (from the group logo) |
 | `src/contact.php`, `src/form.js` | Enquiry form; `contact.php` emails info@hargreavesutilitygroup.co.uk (needs PHP on the server) |
 
 ### Colours (from the group logo)

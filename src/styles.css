@@ -332,7 +332,7 @@ footer.site { background: #05070b; }
 }
 
 /* Company cards: each company's badge from the group logo, then what it does */
-.company-card img { height: 60px; width: auto; margin: 0 0 16px; }
+.company-card img { height: 60px; width: auto; max-width: 100%; object-fit: contain; object-position: left; margin: 0 0 16px; }
 .company-card .services { margin: 0 0 16px; padding-left: 1.1em; }
 .company-card .services li { margin-bottom: 4px; }
 .company-card .where { color: var(--muted); font-size: 0.92rem; margin: 0 0 12px; }
@@ -343,3 +343,12 @@ footer.site { background: #05070b; }
 /* Menu links jump to sections on this one-page site: stop below the sticky header */
 section[id] { scroll-margin-top: 96px; }
 @media (max-width: 760px) { section[id] { scroll-margin-top: 68px; } }
+
+/* Dark sections (About, Our Companies) to carry on from the black header and hero.
+   The company cards stay white, as the company logos are made for a white ground. */
+section.dark { background: #0b1220; color: #e6edf5; }
+section.dark.black { background: #000; }
+section.dark h2 { color: #fff; }
+section.dark .lead { color: #c9d6e2; }
+section.dark ul.checks li::before { color: var(--on-dark-accent); }
+section.dark .card { box-shadow: none; color: var(--text); }
