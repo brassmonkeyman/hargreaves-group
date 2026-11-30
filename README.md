@@ -2,7 +2,7 @@
 
 The group website for Hargreaves Utility Group, parent company of SES Utilities, Derbyshire Fire & Safety and Coastline Safety Services. It replaces the WordPress site at hargreavesutilitygroup.co.uk.
 
-Built with [Eleventy](https://www.11ty.dev/) from the Coastline Safety Services design system (in the `hargreaves-coastline` repository, `design-system/`): the same components and class names, with the group's colours, a black header to suit the group logo, and a one-page layout.
+Built with [Eleventy](https://www.11ty.dev/) from the group design system in this repository (`design-system/`): the same components and class names as the three company sites, with the group's colours, a black header to suit the group logo, and a one-page layout.
 
 - Preview (GitHub Pages): https://brassmonkeyman.github.io/hargreaves-group/
 - Live site: https://hargreavesutilitygroup.co.uk/ (not connected yet: see "Going live")
@@ -21,6 +21,7 @@ Nothing goes straight to `main`: branch, pull request, review (with a Netlify de
 | `src/_data/site.json` | Name, phone, email, address, logo, menu items |
 | `src/styles.css` | All styling. Group colours at the top; the dark header and company-card styles at the end |
 | `src/images/` | Header logo (built from the group logo's emblem and wordmark), the full group logo, and the three company logos (copied from their sites) |
+| `design-system/` | **Design system for all four group sites**: brand book, each site's colours and differences, design tokens, component styles and previews. Not published; open `design-system/index.html` to browse it |
 | `src/contact.php`, `src/form.js` | Enquiry form; `contact.php` emails info@hargreavesutilitygroup.co.uk (needs PHP on the server) |
 
 ### Colours (from the group logo)
