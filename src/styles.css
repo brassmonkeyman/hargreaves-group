@@ -1,6 +1,6 @@
 :root {
   /* Hargreaves Utility Group colours, sampled from the group logo. Layout and
-     components come from the Coastline Safety Services design system. */
+     components come from the group design system (design-system/). */
   --charcoal: #0f1f33;     /* deep navy: headings, the Get in Touch band */
   --brand: #0058b8;        /* wordmark blue: card edges, ticks, underlines on light grounds */
   --brand-dark: #0058b8;   /* links and buttons on white (white text on it, and it on white, 7:1+) */
