@@ -332,7 +332,9 @@ footer.site { background: #05070b; }
 }
 
 /* Company cards: each company's badge from the group logo, then what it does */
-.company-card img { height: 60px; width: auto; max-width: 100%; object-fit: contain; object-position: left; margin: 0 0 16px; }
+.company-card img { height: 60px; width: auto; max-width: 100%; object-fit: contain; object-position: left; }
+.company-card .card-logo { display: inline-block; max-width: 100%; margin: 0 0 16px; border-radius: 4px; }
+.company-card .card-logo:focus-visible { outline: 3px solid var(--brand-dark); outline-offset: 4px; }
 .company-card .services { margin: 0 0 16px; padding-left: 1.1em; }
 .company-card .services li { margin-bottom: 4px; }
 .company-card .where { color: var(--muted); font-size: 0.92rem; margin: 0 0 12px; }
@@ -361,3 +363,15 @@ section.dark form .req { color: #ff9a8f; }
 section.dark form .optional, section.dark .form-note { color: #c9d6e2; }
 section.dark .btn { background: var(--brand-light); color: var(--charcoal); }
 section.dark form input:focus, section.dark form textarea:focus, section.dark form select:focus { outline: 2px solid var(--on-dark-accent); outline-offset: 2px; }
+
+/* Hero logo: the three company lozenges in the image link to the company sites.
+   Positions are percentages of the image (from the script that built it:
+   lozenges 774 x 265 of 2560, at x 60 / 893 / 1726, y 1932), so they stay
+   aligned at any size. */
+.hero-logo-map { position: relative; }
+.hero-logo-map .lz { position: absolute; top: 75.47%; width: 30.23%; height: 10.35%; border-radius: 5.4% / 15.9%; transition: box-shadow 0.15s; }
+.hero-logo-map .lz-ses { left: 2.34%; }
+.hero-logo-map .lz-dfs { left: 34.88%; }
+.hero-logo-map .lz-cst { left: 67.42%; }
+.hero-logo-map .lz:hover { box-shadow: 0 0 0 3px var(--on-dark-accent); }
+.hero-logo-map .lz:focus-visible { outline: 3px solid var(--on-dark-accent); outline-offset: 3px; }
